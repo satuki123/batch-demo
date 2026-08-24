@@ -1,0 +1,3 @@
+@echo off
+echo Cleaning temp files...
+pause
